@@ -4,7 +4,7 @@ Signed builds of the AE Assistant panel for Adobe Premiere Pro (macOS).
 
 ## Install
 
-1. Download `AE-Assistant-<version>.pkg` from the [latest release](../../releases/latest).
+1. Download the installer: [AE-Assistant.pkg](https://github.com/jcsteck/AE-Assistant-releases/releases/latest/download/AE-Assistant.pkg) (always the newest version).
 2. Open it and click through the installer.
    If macOS says it can't verify the developer, open **System Settings → Privacy & Security**
    and click **Open Anyway**.
